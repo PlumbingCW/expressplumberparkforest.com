@@ -30,6 +30,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div class="topbar-area">Park Forest · Matteson · Richton Park · Olympia Fields · University Park · Chicago Heights</div><div>24/7 Emergency Line · <a href="tel:18663106010">(866) 310-6010</a></div></div></div>
@@ -54,9 +68,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <p class="service-hero-intake">When you call about replacing a heater, tell us what failed and whether the existing unit uses gas or electricity.</p><p class="lead">When the tank has split, the fix is a new heater sized to your household, vented correctly and permitted with the Village, not another patch.</p>
 <div class="cta-row"><a class="btn" href="tel:18663106010"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg>Call (866) 310-6010</a></div><div class="chips"><span class="chip">Failed tank swaps</span><span class="chip">Gas and electric</span><span class="chip">Permit handled with the Village</span><span class="chip">Sizing and venting checked</span></div></div></div></div>
 <section class="sec"><div class="wrap twocol"><article>
-<p>Once a tank splits, repair is off the table, and every minute it runs adds to the mess. Our line is open 24/7 at (866) 310-6010. Before we get there, shut the cold water valve above the heater, turn off the power or gas control, and keep a towel or wet vac close to the base.</p>
+<p data-dispatch-edge="end">Once a tank splits, repair is off the table, and every minute it runs adds to the mess. Our line is open 24/7 at (866) 310-6010. Before we get there, shut the cold water valve above the heater, turn off the power or gas control, and keep a towel or wet vac close to the base.</p>
 <div class="urgent">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is it time to replace the heater?</strong><p class="body-dispatch-text">Mention its age, fuel type and whether you still have any hot water.</p></div><a class="body-dispatch-call" href="tel:18663106010">Call (866) 310-6010</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is it time to replace the heater?</strong><p class="body-dispatch-text">Mention its age, fuel type and whether you still have any hot water.</p></div><a class="body-dispatch-call" href="tel:18663106010">Call (866) 310-6010</a></section>
 <h2>Your tank has failed and water is on the floor</h2><p>Stop the water first, because the tank will keep refilling from the street supply until you do. We book same-day appointments when the schedule allows, including after-hours calls. Whatever is already wet, getting the supply off is what limits the damage.</p><ul><li>Close the cold supply valve on top of the heater. If it will not turn, shut the main water valve for the house.</li><li>Switch off the breaker for an electric unit or turn a gas control to off. If you smell gas, leave and call the gas utility or 911 from outside.</li><li>Do not touch wet cords, outlets or a panel while standing in water.</li><li>Take photos of the leak and the tank label for your insurer.</li></ul></div>
 
 <section class="leadsmart-intake" id="leadsmart-intake-brand" aria-labelledby="leadsmart-intake-brand-title">

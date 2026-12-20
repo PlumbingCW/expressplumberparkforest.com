@@ -30,6 +30,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
 @media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <div class="topbar"><div class="wrap"><div class="topbar-area">Park Forest · Matteson · Richton Park · Olympia Fields · University Park · Chicago Heights</div><div>24/7 Emergency Line · <a href="tel:18663106010">(866) 310-6010</a></div></div></div>
@@ -55,9 +69,9 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="cta-row"><a class="btn" href="tel:18663106010"><svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"></path></svg>Call (866) 310-6010</a></div><div class="chips"><span class="chip">Pump failure in storms</span><span class="chip">Float switch and check valve</span><span class="chip">Battery and water backups</span><span class="chip">New pit installation</span></div></div></div></div>
 <section class="sec"><div class="wrap twocol"><article>
 <p>If heavy rain is falling and your sump pump has gone quiet, the basement can take on water in a short time. We dispatch 24/7, and a few checks before we arrive can sometimes tell you whether the pump has power.</p>
-<p>Look into the pit. If the water is near the top and the pump is not running, confirm that the cord is plugged in and the outlet's reset button, usually a GFCI, has not tripped. Do not stand in water while checking anything electrical, and if the floor is wet around the panel, stay out and call us.</p>
+<p data-dispatch-edge="end">Look into the pit. If the water is near the top and the pump is not running, confirm that the cord is plugged in and the outlet's reset button, usually a GFCI, has not tripped. Do not stand in water while checking anything electrical, and if the floor is wet around the panel, stay out and call us.</p>
 <div class="urgent">
-<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the sump pit filling up?</strong><p class="body-dispatch-text">Say whether the pump runs, cycles nonstop or has stopped moving water.</p></div><a class="body-dispatch-call" href="tel:18663106010">Call (866) 310-6010</a></section>
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service" data-dispatch-tighten><div class="body-dispatch-copy"><strong class="body-dispatch-label">Is the sump pit filling up?</strong><p class="body-dispatch-text">Say whether the pump runs, cycles nonstop or has stopped moving water.</p></div><a class="body-dispatch-call" href="tel:18663106010">Call (866) 310-6010</a></section>
 <h2>Sump Pump Stopped or Pit Overflowing in a Storm</h2><p>A dead pump during a storm is a race against the groundwater. Move anything valuable off the basement floor, and turn off power to wet areas only if you can reach the panel while staying dry.</p><p>We offer same-day appointments when available, and after-hours calls reach a dispatcher. If water is entering through the floor drain or toilet instead of the pit, that is sewer water and a sump pump will not stop it.</p><ul><li>Check that the pump is plugged in and the GFCI outlet is reset.</li><li>Lift the float by hand. If the pump starts, the float is the problem.</li><li>Do not stand in water near outlets, the panel or the pump cord.</li><li>Move stored items, furniture legs and electronics up off the floor.</li></ul></div>
 
 <section class="leadsmart-intake" id="leadsmart-intake-p0" aria-labelledby="leadsmart-intake-p0-title">
